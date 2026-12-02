@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this software, please cite it as below."
+type: software
+title: agentic-procurement-intake
+abstract: "An intake agent that turns a staff purchase request into an approvable package; people decide"
+authors:
+  - given-names: Flavio
+    family-names: Mericio
+version: 0.1.0
+date-released: "2026-10-21"
+license: MIT
+repository-code: "https://github.com/flam7791/agentic-procurement-intake"
+url: "https://github.com/flam7791/agentic-procurement-intake"
+keywords:
+  - procurement
+  - ai-agents
+  - mvp
+  - human-in-the-loop
+  - product-management
