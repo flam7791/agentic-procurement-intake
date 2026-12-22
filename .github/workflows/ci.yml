@@ -17,7 +17,13 @@ jobs:
         run: pytest -q
       - name: Definition of Done - every Done story has a test
         run: python tools/trace.py
+      - name: Evaluation gates - control, classification; screening reported
+        run: python evals/run_eval.py
       - name: Sample requests and the human checkpoints run end to end
         run: python tools/demo.py --out out
+      - name: Engineering standards (ai-engineering-framework)
+        run: |
+          pip install "git+https://github.com/flam7791/ai-engineering-framework@v0.3.0"
+          aief check --strict .
       - name: Scrub for material that must not be public
         run: python tools/scrub_check.py .

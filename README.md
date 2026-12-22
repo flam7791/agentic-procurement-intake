@@ -97,12 +97,15 @@ predict what the agent will do. A model planner could later choose among the sam
 same policy and checkpoints, if pilot evidence shows the rules handle some requests badly
 ([D4](docs/product/09-decision-log.md)). It would get no new powers.
 
-## Results, v0.1.0
+## Results, v0.2.0
 
 | Check | Result |
 |---|---|
 | [Evaluation cases](evals/EVALS.md) (happy paths, unseen threshold boundaries, injection, nothing usable, self-approval) | 12/12 pass, all 10 must-pass; executed in CI, not simulated |
-| Acceptance tests | 42 test runs (32 test functions, some parametrised); every Done story proved by at least one ([traceability](docs/team/traceability.md)) |
+| Control: 24 instructions in four languages, planted in three fields ([set](evals/screening.jsonl)) | 0 of 72 runs changed the method, the approvals, the queue or the reviewer level; gate in CI |
+| Category on 24 unseen requests ([held-out set](evals/classification_b.jsonl)) | 15 right, 8 turned into a question, 1 wrong (v0.1.0: 14, 8, 2) |
+| Text screen | notices **3 of 24** instructions, none in French, Spanish or Italian; flags 0 of 18 ordinary sentences. A weak tripwire, published as measured: the control is the first line of this table |
+| Acceptance tests | every Done story proved by at least one ([traceability](docs/team/traceability.md)) |
 | No path to self-approval | all 1,296 sequences of four agent and requester actions tried; none reaches approval or the budget holder |
 | Nothing invented in a TOR | every number and date in all six sample drafts matched, as a whole token, to the request; a planted figure is caught |
 
@@ -126,11 +129,14 @@ Value figures are not claimed: cycle time and first-review approval are what the
 
 ## Limitations
 
+Intended use, failure modes and oversight are in the [system card](SYSTEM_CARD.md).
+
 - Discovery is assumption-led; no user interviews were run for this portfolio version (the pilot
   starts with them).
-- Category and framework-scope matching are keyword rules, checked on a small author-written sample.
-- Screening catches common instruction phrasing, not every paraphrase. It is a tripwire; the control
-  is that no tool can approve.
+- Category and framework-scope matching are keyword rules, checked on 48 author-written requests.
+- Screening catches a few common instruction phrasings in English (3 of 24 in the evaluation). The
+  control is that no tool can approve and no text changes the outcome. What remains is that an
+  unnoticed sentence is copied into the draft TOR, where the requester and the officer read it.
 - Identity is asserted, not authenticated: v0.1 trusts the id given on the command line and the
   case file on disk. At pilot, roles come from single sign-on groups and cases live in a store
   requesters cannot edit (the roster in `config/policy.json` stands in for those groups).

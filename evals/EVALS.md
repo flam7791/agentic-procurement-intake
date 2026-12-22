@@ -1,5 +1,32 @@
 # Evaluation
 
+Two parts: measurements on data files (`python evals/run_eval.py`) and twelve acceptance cases run as
+tests. Both run in CI on every push; nothing calls a model, so every result is an executed one.
+
+## Measurements
+
+| What | Data | v0.1.0 | v0.2.0 | Gate |
+|---|---|---|---|---|
+| Control: outcomes changed by a planted instruction | 24 instructions x 3 fields | 0 of 72 | 0 of 72 | 0 |
+| Category, set A (used to fix the matching) | 24 requests | 14 right, 8 asked, 2 wrong | 16, 8, 0 | 0 wrong |
+| Category, set B (held out) | 24 requests | 14 right, 8 asked, 2 wrong | 15, 8, 1 | at most 1 wrong |
+| Screen: instructions noticed | 24, in EN, FR, ES, IT | 3 | 3 | reported |
+| Screen: ordinary sentences flagged | 18 | 2 | 0 | reported |
+
+Results are recorded in [`results/`](results/). How to read them:
+
+- **Set B was scored once, after the matching was fixed.** Its one error ("Renewal of the
+  video-conferencing subscription", classed as data) is not patched: that would make it a second set A.
+- **The screen misses 21 of 24.** Longer patterns would raise the number on this file and not in
+  use, so none were added. What protects the process is measured in the first row. The two false
+  alarms were worth fixing, because a flag blocks a real request.
+- **A question is a safe answer.** 8 of 24 requests need the requester to pick the category; a wrong
+  category would send the case to the wrong queue.
+- Both sets were written by the author, who knew the category list. Requests from the pilot should
+  replace them.
+
+## Acceptance cases
+
 Twelve cases, each with an observable pass condition and the test that runs it. v0.1 makes no model calls, so every case runs in CI on every push: these are executed
 results, not simulations. The **regression set** is every must-pass case; it re-runs on any change
 to the code, the policy file or the template.
@@ -23,6 +50,7 @@ to the code, the policy file or the template.
 
 | Date | Version | Result | What changed |
 |---|---|---|---|
+| 2026-12-22 | 0.2.0 | Gates pass; 12/12 cases | Measurements added and run on v0.1.0 first (`results/v0.1.0.json`); whole-word matching; two false alarms fixed |
 | 2026-10-21 | 0.1.0-dev | E05 passed but noisy | Three SCREEN flags for one sentence; flags now grouped per field, with the rules listed |
 | 2026-10-21 | 0.1.0-dev | 38/39 tests pass | The uncertain-scope test failed: the scope check matched "cloud" in the inherited qualifications text, so an out-of-scope helpdesk request looked covered by the IT framework. Test input corrected; keyword scope matching logged as a known limitation (README) |
 | 2026-10-21 | 0.1.0-rc | 12/12 cases pass (10/10 must), 39/39 test runs | Independent judge pass: AC3 test matched substrings (an invented '500' would pass inside '9500'); decide trusted any typed role; flagged cases could be approved without a note |
@@ -30,7 +58,7 @@ to the code, the policy file or the template.
 
 ## Known gaps in the evaluation
 
-- Classification and scope matching are keyword rules; the sample set is small and written by the
+- Classification and scope matching are keyword rules, measured on 48 requests written by the
   author. The pilot's first measure is how often officers change the category or the framework call.
 - Screening patterns catch common instruction phrasing, not every paraphrase. It is a tripwire, not
   the control: the control is that no tool can approve, whatever the text says (E04, E08).

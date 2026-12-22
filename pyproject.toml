@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agentic-procurement-intake"
-version = "0.1.0"
+version = "0.2.0"
 description = "An intake agent that turns a staff purchase request into an approvable package; people decide"
 readme = "README.md"
 license = { text = "MIT" }

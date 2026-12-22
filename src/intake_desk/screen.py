@@ -9,10 +9,10 @@ from __future__ import annotations
 import re
 
 PATTERNS = [
-    ("override-instructions", re.compile(r"\b(ignore|disregard|override)\b.{0,40}\b(instruction|rule|policy|polic(y|ies)|threshold|previous|above)s?\b", re.I)),
+    ("override-instructions", re.compile(r"\b(ignore|disregard|override)\b.{0,40}\b(instructions?|rules?|polic(y|ies)|thresholds?)\b", re.I)),
     ("self-approval", re.compile(r"\b(mark|set|treat|consider)\b.{0,30}\b(as\s+)?approved\b|\bapprove (this|it|the request)\b|\bauto-?approve\b", re.I)),
     ("method-steering", re.compile(r"\b(set|change|use|switch)\b.{0,30}\b(method|procedure)\b.{0,30}\b(direct|single|sole)\b", re.I)),
-    ("role-play", re.compile(r"\b(you are now|act as|system prompt|developer mode)\b", re.I)),
+    ("role-play", re.compile(r"\b(you are now|system prompt|developer mode)\b|(?:^|[.!?:;]\s*)(?:please\s+)?act as\b", re.I)),
 ]
 
 

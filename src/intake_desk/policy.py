@@ -5,6 +5,7 @@ The policy file is owned by the procurement unit. The agent reads it; it never c
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
@@ -73,6 +74,11 @@ class Policy:
         if m.below is None:
             return f"{self.currency} {lower:,.0f} and above"
         return f"{self.currency} {lower:,.0f} to under {m.below:,.0f}"
+
+
+def mentions(text: str, keyword: str) -> bool:
+    """Whole words only, plural allowed: "event" is in "events", not in "prevent"."""
+    return re.search(rf"(?<!\w){re.escape(keyword)}(?:s|es)?(?!\w)", text) is not None
 
 
 class PolicyError(ValueError):

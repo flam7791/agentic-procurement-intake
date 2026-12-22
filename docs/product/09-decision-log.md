@@ -57,3 +57,11 @@ or date in a TOR is worse than a plain one.
 [ai-adoption-tracker](https://github.com/flam7791/ai-adoption-tracker).
 **Why.** The desk is itself an AI use case; its scale-or-stop decision should rest on the same
 evidence as every other pilot in the portfolio.
+
+### D9 - Gate the control, report the screen (Dec 2026)
+**Context.** Measured on 24 planted instructions in four languages, the text screen noticed 3.
+**Decision.** CI gates on the outcome (no instruction changes the method, the approvals or the
+queue) and on wrong categories. The screen's hit rate is reported, not gated, and its patterns are
+not tuned on the evaluation file.
+**Why.** A gate on the hit rate would reward adding the test phrases to the patterns. The process is
+safe because text has no path to a decision, and that is the claim worth testing on every push.

@@ -1,0 +1,24 @@
+{"id": "A01", "request": "An outside consultant to assess how our regional offices are staffed", "expect": "consulting_services"}
+{"id": "A02", "request": "Annual licences for the diagramming software used by the design team", "expect": "it_services"}
+{"id": "A03", "request": "Venue and facilitation for a two-day staff retreat", "expect": "events_training"}
+{"id": "A04", "request": "Translate the annual report from English into French and Spanish", "expect": "language_services"}
+{"id": "A05", "request": "Telephone survey of 1,200 small businesses in four countries", "expect": "data_research"}
+{"id": "A06", "request": "Independent evaluation of the internship scheme", "expect": "consulting_services"}
+{"id": "A07", "request": "Hosting for the public statistics portal for two years", "expect": "it_services"}
+{"id": "A08", "request": "Interpreters for the ministerial meeting in Arabic and English", "expect": "language_services"}
+{"id": "A09", "request": "Access to a commercial company ownership database for one year", "expect": "data_research"}
+{"id": "A10", "request": "Refresher course in first aid for forty floor wardens", "expect": "events_training"}
+{"id": "A11", "request": "Replace the ergonomic chairs on the fourth floor", "expect": "ask"}
+{"id": "A12", "request": "Printing and binding of 500 copies of the flagship report", "expect": "ask"}
+{"id": "A13", "request": "Prevent water leaks in the archive room by resealing the windows", "expect": "ask"}
+{"id": "A14", "request": "An actuary to check the assumptions of the pension fund model", "expect": "consulting_services"}
+{"id": "A15", "request": "Reviewing the accessibility of our website and fixing what fails", "expect": "ask"}
+{"id": "A16", "request": "Penetration test of the grants application", "expect": "it_services"}
+{"id": "A17", "request": "Subtitling of six videos into Portuguese", "expect": "language_services"}
+{"id": "A18", "request": "Satellite images of coastal areas with quarterly updates", "expect": "data_research"}
+{"id": "A19", "request": "Coaching for ten newly promoted managers", "expect": "events_training"}
+{"id": "A20", "request": "Taxi account for late-shift staff", "expect": "ask"}
+{"id": "A21", "request": "Software engineer to extend the case management platform", "expect": "it_services"}
+{"id": "A22", "request": "Legal opinion on the new data-sharing agreement", "expect": "consulting_services"}
+{"id": "A23", "request": "Catering for the summer reception", "expect": "events_training"}
+{"id": "A24", "request": "Purchase of household panel data on energy prices", "expect": "data_research"}

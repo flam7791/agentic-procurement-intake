@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## v0.2.0 - 2026-12-22
+
+- **Fixed:** category and framework-scope keywords match whole words. "Prevent water leaks" was classed as an event.
+- **Fixed:** the text screen no longer blocks "will act as secretary" or "disregard chapters above the page limit".
+- **Added:** an evaluation in CI: 72 runs showing that instruction-like text changes no outcome (gate), 48 requests for the category (gate on wrong answers, half of them held out) and 42 phrasings for the text screen (reported). The v0.1.0 results are recorded.
+- System card; `aief check --strict` in CI, so the repository is held to the portfolio's engineering standards.
 - Repository hygiene, no behaviour change: Dependabot for GitHub Actions and Python dependencies; actions/checkout and actions/setup-python at v7, as in the platform repositories; SECURITY.md and CITATION.cff.
 
 ## v0.1.0 - 2026-10-21

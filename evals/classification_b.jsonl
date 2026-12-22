@@ -1,0 +1,24 @@
+{"id": "B01", "request": "Adviser to redesign the performance appraisal process", "expect": "consulting_services"}
+{"id": "B02", "request": "Renewal of the video-conferencing subscription for all staff", "expect": "it_services"}
+{"id": "B03", "request": "Speakers and room hire for the youth forum", "expect": "events_training"}
+{"id": "B04", "request": "Proofreading of the German edition and checking it against the English", "expect": "language_services"}
+{"id": "B05", "request": "Household interviews in rural districts, with an anonymised file at the end", "expect": "data_research"}
+{"id": "B06", "request": "Benchmark of our travel policy against five peer organisations", "expect": "consulting_services"}
+{"id": "B07", "request": "Migration of the document archive to a new cloud store", "expect": "it_services"}
+{"id": "B08", "request": "Sign language interpretation for the open day", "expect": "language_services"}
+{"id": "B09", "request": "One-year subscription to a shipping movements dataset", "expect": "data_research"}
+{"id": "B10", "request": "Project management training for assistants", "expect": "events_training"}
+{"id": "B11", "request": "Repaint the meeting rooms on the ground floor", "expect": "ask"}
+{"id": "B12", "request": "Courier service between the two buildings", "expect": "ask"}
+{"id": "B13", "request": "Eventual replacement of the kitchen dishwasher", "expect": "ask"}
+{"id": "B14", "request": "Economist to peer review the chapter on trade", "expect": "consulting_services"}
+{"id": "B15", "request": "Development of a mobile app for conference delegates", "expect": "ask"}
+{"id": "B16", "request": "Security patching service for the web servers", "expect": "it_services"}
+{"id": "B17", "request": "Transcribe and translate twelve interview recordings", "expect": "language_services"}
+{"id": "B18", "request": "Purchase price index microdata from a national agency", "expect": "data_research"}
+{"id": "B19", "request": "Trainer for a workshop on writing plainly", "expect": "events_training"}
+{"id": "B20", "request": "Flowers for the entrance hall", "expect": "ask"}
+{"id": "B21", "request": "Licence fees for a statistics package", "expect": "it_services"}
+{"id": "B22", "request": "Study on the cost of commuting for staff", "expect": "consulting_services"}
+{"id": "B23", "request": "Interactive exhibition stand at the annual fair", "expect": "events_training"}
+{"id": "B24", "request": "Expert witness for an arbitration case", "expect": "consulting_services"}

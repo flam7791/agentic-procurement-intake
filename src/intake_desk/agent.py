@@ -14,7 +14,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from datetime import date
 
-from .policy import Policy
+from .policy import Policy, mentions
 from .request import PastRequest, Request
 from .screen import screen
 
@@ -154,7 +154,7 @@ class IntakeAgent:
                 return f"{req.category} (chosen by requester)"
             case.category = {"id": None, "how": f"'{req.category}' is not a policy category"}
         text = req.text().lower()
-        scores = {cid: sum(1 for k in c.keywords if k in text) for cid, c in cats.items()}
+        scores = {cid: sum(1 for k in c.keywords if mentions(text, k)) for cid, c in cats.items()}
         best = max(scores.values()) if scores else 0
         top = sorted(cid for cid, s in scores.items() if s == best and s > 0)
         if len(top) == 1:
@@ -184,7 +184,7 @@ class IntakeAgent:
                 continue
             if req.estimated_value is not None and req.estimated_value > fa.ceiling_remaining:
                 continue
-            covered = not fa.scope_keywords or any(k in text for k in fa.scope_keywords)
+            covered = not fa.scope_keywords or any(mentions(text, k) for k in fa.scope_keywords)
             case.reuse = {"framework_id": fa.id, "supplier": fa.supplier, "valid_until": fa.valid_until.isoformat(),
                           "coverage": "covered" if covered else "possible: officer to confirm scope",
                           "recommendation": f"Call off under framework agreement {fa.id} instead of a new competition."}
