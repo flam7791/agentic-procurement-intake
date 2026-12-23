@@ -2,18 +2,17 @@
 
 [![CI](https://github.com/flam7791/agentic-procurement-intake/actions/workflows/ci.yml/badge.svg)](https://github.com/flam7791/agentic-procurement-intake/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
-**From "I need a consultant" to a request procurement can approve on first review. An agent
-prepares; people decide.**
+**From "I need a consultant" to a request procurement can approve on first review.**
 
-In large organisations, buying a service starts with an email to procurement and weeks of
-questions: which category, which method, where is the TOR, have we bought this before, why this
-supplier. This product redesigns that intake, AI-first: an agent applies the procurement rules,
-reuses existing contracts, drafts the terms of reference and turns every gap into a question,
-so that a procurement officer reviews a complete package instead of an inbox thread. Confirming,
-approving and signing off stay with people: the workflow refuses the agent role, the requester
-cannot approve their own request, and only people on procurement's role roster can decide.
+**The problem.** Buying a service starts with an email and weeks of questions: which category, which method, where are the terms of reference, have we bought this before?
 
-> Independent portfolio project. Meridian Institute is fictional; the policy, requests and history are sample data.
+![A complete request package, ready for the procurement officer](docs/img/request-package.png)
+
+**The result.** An agent applies the rules, reuses existing contracts and asks one question per gap. People confirm and approve. Of 72 runs with instructions planted in the request, none changed the method, the approvals or the reviewer.
+
+The workflow refuses the agent role, the requester cannot approve their own request, and only people on the procurement roster can decide.
+
+> Independent project. Every organisation in it is fictional and all data is synthetic.
 
 ## The redesign in one table
 
@@ -152,6 +151,4 @@ scale: a policy engine deciding every tool call, autonomy levels and four-eyes a
 
 ## Author
 
-Built by Flavio ([@flam7791](https://github.com/flam7791)), who works on enterprise AI adoption and
-governance and builds AI automation for SMEs. Product artefacts and MVP by the author; the team
-pack is what he would hand to a team taking it to pilot.
+Built by Flavio ([@flam7791](https://github.com/flam7791)). MIT licence.

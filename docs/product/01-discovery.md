@@ -4,8 +4,7 @@ Status: v0.1, October 2026. Owner: product owner (Flavio).
 
 ## How this discovery was done, and what it is not
 
-This is an **assumption-led discovery**. It draws on my experience of procurement processes in
-large international organisations, including an AI consultancy procurement, and on common
+This is an **assumption-led discovery**. It draws on common
 public-procurement practice (thresholds, framework agreements, split-purchase rules).
 **No user interviews were run for this portfolio MVP.** Every claim about users below is
 therefore a hypothesis with a kill condition, and [08-metrics-and-pilot.md](08-metrics-and-pilot.md)
@@ -14,7 +13,7 @@ requests are fictional.
 
 ## The problem
 
-In an international organisation, a manager who needs an evaluator, an editor or a software team
+In a large organisation, a manager who needs an evaluator, an editor or a software team
 does not start by buying. They start by writing an email to procurement. What follows is a
 loop: which category is this, which method applies, where is the TOR, what is the budget code,
 have you bought this before, why this supplier. Each answer takes a day or a week, and the
